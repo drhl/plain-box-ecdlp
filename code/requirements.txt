@@ -1,0 +1,7 @@
+# All scripts are syntax-compatible with Python 3.10+ (using any compatible NumPy/SymPy).
+# The exact pinned reproduction environment below requires Python 3.12+ (numpy==2.5.1)
+# and was verified on Python 3.13.14.
+# Live ECM factorization timings/seeds in factor_cm_disc.py depend on SymPy internals,
+# whereas all mathematical proofs rest strictly on deterministic verification (--verify-only).
+numpy==2.5.1
+sympy==1.14.0

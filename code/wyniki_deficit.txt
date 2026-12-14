@@ -1,0 +1,260 @@
+deficit_test.py -- controlled test of T_0(a, b) for a = -3 vs generic a
+====================================================================================================
+PART A0 -- REPLICA OF ORIGINAL SAMPLE (SEED1=20261214 + SEED2=31415926; 44 curves from data_spectrum.json)
+====================================================================================================
+  src   typ   bits |     p |    X |   f | Ttw(0)/X   Ttw(0)/sqrt(X) | chi(-3) | E2/X^2
+  SEED1 a=-3  2^12 |   2437 |   49 |   42 | -0.1429    -1.000      | +1 |   2.635
+  SEED1 a=-3  2^12 |   3449 |   58 |   58 | +0.0000    +0.000      | -1 |   4.311
+  SEED1 rand  2^12 |   2203 |   46 |   54 | +0.1739    +1.180      | +1 |   5.434
+  SEED1 rand  2^12 |   2381 |   48 |   44 | -0.0833    -0.577      | -1 |   3.009
+  SEED1 a=-3  2^14 |   9199 |   95 |   88 | -0.0737    -0.718      | +1 |   3.220
+  SEED1 a=-3  2^14 |   8609 |   92 |  100 | +0.0870    +0.834      | -1 |   4.673
+  SEED1 rand  2^14 |  10061 |  100 |  114 | +0.1400    +1.400      | -1 |   5.492
+  SEED1 rand  2^14 |   8737 |   93 |   96 | +0.0323    +0.311      | +1 |   4.154
+  SEED1 a=-3  2^16 |  44843 |  211 |  198 | -0.0616    -0.895      | -1 |   3.386
+  SEED1 a=-3  2^16 |  43933 |  209 |  206 | -0.0144    -0.208      | +1 |   3.791
+  SEED1 rand  2^16 |  45053 |  212 |  202 | -0.0472    -0.687      | -1 |   3.542
+  SEED1 rand  2^16 |  36821 |  191 |  200 | +0.0471    +0.651      | -1 |   4.431
+  SEED2 a=-3  2^12 |   3797 |   61 |   54 | -0.1148    -0.896      | -1 |   2.943
+  SEED2 a=-3  2^12 |   3571 |   59 |   62 | +0.0508    +0.391      | +1 |   4.388
+  SEED2 a=-3  2^12 |   3907 |   62 |   58 | -0.0645    -0.508      | +1 |   3.198
+  SEED2 a=-3  2^12 |   3019 |   54 |   52 | -0.0370    -0.272      | +1 |   3.321
+  SEED2 rand  2^12 |   2371 |   48 |   56 | +0.1667    +1.155      | +1 |   5.661
+  SEED2 rand  2^12 |   3989 |   63 |   62 | -0.0159    -0.126      | -1 |   3.747
+  SEED2 rand  2^12 |   3499 |   59 |   42 | -0.2881    -2.213      | +1 |   1.729
+  SEED2 rand  2^12 |   3109 |   55 |   74 | +0.3455    +2.562      | +1 |   8.277
+  SEED2 a=-3  2^13 |   6337 |   79 |   70 | -0.1139    -1.013      | +1 |   2.968
+  SEED2 a=-3  2^13 |   6899 |   83 |   92 | +0.1084    +0.988      | -1 |   5.216
+  SEED2 a=-3  2^13 |   5897 |   76 |   70 | -0.0789    -0.688      | -1 |   3.104
+  SEED2 a=-3  2^13 |   5507 |   74 |   54 | -0.2703    -2.325      | -1 |   1.787
+  SEED2 rand  2^13 |   5639 |   75 |   86 | +0.1467    +1.270      | -1 |   5.546
+  SEED2 rand  2^13 |   6791 |   82 |   78 | -0.0488    -0.442      | -1 |   3.351
+  SEED2 rand  2^13 |   6143 |   78 |   82 | +0.0513    +0.453      | -1 |   4.439
+  SEED2 rand  2^13 |   6043 |   77 |   88 | +0.1429    +1.254      | +1 |   5.409
+  SEED2 a=-3  2^14 |  13217 |  114 |  126 | +0.1053    +1.124      | -1 |   5.004
+  SEED2 a=-3  2^14 |  13049 |  114 |  114 | +0.0000    +0.000      | -1 |   3.819
+  SEED2 a=-3  2^14 |  10729 |  103 |  112 | +0.0874    +0.887      | +1 |   4.721
+  SEED2 a=-3  2^14 |  10321 |  101 |  100 | -0.0099    -0.100      | +1 |   3.670
+  SEED2 rand  2^14 |  13249 |  115 |  128 | +0.1130    +1.212      | +1 |   5.251
+  SEED2 rand  2^14 |  10243 |  101 |   90 | -0.1089    -1.095      | +1 |   2.917
+  SEED2 rand  2^14 |  15569 |  124 |  136 | +0.0968    +1.078      | -1 |   4.865
+  SEED2 rand  2^14 |  12497 |  111 |  126 | +0.1351    +1.424      | -1 |   5.523
+  SEED2 a=-3  2^16 |  43541 |  208 |  210 | +0.0096    +0.139      | -1 |   4.056
+  SEED2 a=-3  2^16 |  60413 |  245 |  242 | -0.0122    -0.192      | -1 |   3.858
+  SEED2 rand  2^16 |  36161 |  190 |  188 | -0.0105    -0.145      | -1 |   3.892
+  SEED2 rand  2^16 |  40739 |  201 |  182 | -0.0945    -1.340      | -1 |   3.111
+  SEED2 a=-3  2^18 | 137443 |  370 |  345 | -0.0676    -1.300      | +1 |   3.377
+  SEED2 a=-3  2^18 | 235439 |  485 |  520 | +0.0722    +1.589      | -1 |   4.752
+  SEED2 rand  2^18 | 255413 |  505 |  474 | -0.0614    -1.379      | -1 |   3.409
+  SEED2 rand  2^18 | 254437 |  504 |  474 | -0.0595    -1.336      | +1 |   3.382
+
+  --- aggregation fx (= Ttw(0)/X for fx; Ttw(0)/sqrt(X) for sx) ---
+   2^12 a=-3                      N=  6  mean=-0.0514  sd=0.0719  min=-0.1429  max=+0.0508
+   2^12 rand                      N=  6  mean=+0.0498  sd=0.2248  min=-0.2881  max=+0.3455
+   2^13 a=-3                      N=  4  mean=-0.0887  sd=0.1555  min=-0.2703  max=+0.1084
+   2^13 rand                      N=  4  mean=+0.0730  sd=0.0924  min=-0.0488  max=+0.1467
+   2^14 a=-3                      N=  6  mean=+0.0327  sd=0.0713  min=-0.0737  max=+0.1053
+   2^14 rand                      N=  6  mean=+0.0680  sd=0.0950  min=-0.1089  max=+0.1400
+   2^16 a=-3                      N=  4  mean=-0.0196  sd=0.0300  min=-0.0616  max=+0.0096
+   2^16 rand                      N=  4  mean=-0.0263  sd=0.0598  min=-0.0945  max=+0.0471
+   2^18 a=-3                      N=  2  mean=+0.0023  sd=0.0988  min=-0.0676  max=+0.0722
+   2^18 rand                      N=  2  mean=-0.0605  sd=0.0013  min=-0.0614  max=-0.0595
+   POOLED ALL a=-3                N= 22  mean=-0.0246  sd=0.0921  min=-0.2703  max=+0.1084
+   POOLED ALL rand                N= 22  mean=+0.0351  sd=0.1347  min=-0.2881  max=+0.3455
+   Welch z (a=-3 minus rand) = -1.72   [mean diff: -0.0597]
+   POOLED p<2^15: a=-3 mean=-0.0292 (N=16)   rand mean=+0.0624 (N=16)   gap=-0.0916  z=-2.03
+   SEED1-only (Part-1, 6+6): a=-3 mean=-0.0343   rand mean=+0.0438   gap=-0.0781
+
+  --- aggregation sx (= Ttw(0)/X for fx; Ttw(0)/sqrt(X) for sx) ---
+   2^12 a=-3                      N=  6  mean=-0.3810  sd=0.5324  min=-1.0000  max=+0.3906
+   2^12 rand                      N=  6  mean=+0.3299  sd=1.6663  min=-2.2132  max=+2.5620
+   2^13 a=-3                      N=  4  mean=-0.7595  sd=1.3630  min=-2.3250  max=+0.9879
+   2^13 rand                      N=  4  mean=+0.6337  sd=0.8121  min=-0.4417  max=+1.2702
+   2^14 a=-3                      N=  6  mean=+0.3378  sd=0.7192  min=-0.7182  max=+1.1239
+   2^14 rand                      N=  6  mean=+0.7217  sd=0.9785  min=-1.0945  max=+1.4237
+   2^16 a=-3                      N=  4  mean=-0.2889  sd=0.4344  min=-0.8950  max=+0.1387
+   2^16 rand                      N=  4  mean=-0.3802  sd=0.8435  min=-1.3402  max=+0.6512
+   2^18 a=-3                      N=  2  mean=+0.1448  sd=2.0428  min=-1.2997  max=+1.5893
+   2^18 rand                      N=  2  mean=-1.3579  sd=0.0305  min=-1.3795  max=-1.3363
+   POOLED ALL a=-3                N= 22  mean=-0.1892  sd=0.9198  min=-2.3250  max=+1.5893
+   POOLED ALL rand                N= 22  mean=+0.2095  sd=1.2242  min=-2.2132  max=+2.5620
+   Welch z (a=-3 minus rand) = -1.22   [mean diff: -0.3987]
+   POOLED p<2^15: a=-3 mean=-0.2060 (N=16)   rand mean=+0.5528 (N=16)   gap=-0.7588  z=-2.02
+   SEED1-only (Part-1, 6+6): a=-3 mean=-0.3311   rand mean=+0.3796   gap=-0.7107
+
+  --- aggregation e2x2 (= Ttw(0)/X for fx; Ttw(0)/sqrt(X) for sx) ---
+   2^12 a=-3                      N=  6  mean=+3.4659  sd=0.7240  min=+2.6347  max=+4.3878
+   2^12 rand                      N=  6  mean=+4.6427  sd=2.3167  min=+1.7288  max=+8.2770
+   2^13 a=-3                      N=  4  mean=+3.2687  sd=1.4263  min=+1.7871  max=+5.2156
+   2^13 rand                      N=  4  mean=+4.6861  sd=1.0176  min=+3.3507  max=+5.5456
+   2^14 a=-3                      N=  6  mean=+4.1846  sd=0.7106  min=+3.2204  max=+5.0035
+   2^14 rand                      N=  6  mean=+4.7002  sd=1.0111  min=+2.9172  max=+5.5228
+   2^16 a=-3                      N=  4  mean=+3.7727  sd=0.2813  min=+3.3860  max=+4.0558
+   2^16 rand                      N=  4  mean=+3.7439  sd=0.5588  min=+3.1106  max=+4.4313
+   2^18 a=-3                      N=  2  mean=+4.0644  sd=0.9725  min=+3.3767  max=+4.7521
+   2^18 rand                      N=  2  mean=+3.3953  sd=0.0189  min=+3.3819  max=+3.4086
+   POOLED ALL a=-3                N= 22  mean=+3.7362  sd=0.8500  min=+1.7871  max=+5.2156
+   POOLED ALL rand                N= 22  mean=+4.3895  sd=1.3964  min=+1.7288  max=+8.2770
+   Welch z (a=-3 minus rand) = -1.87   [mean diff: -0.6532]
+   POOLED p<2^15: a=-3 mean=+3.6861 (N=16)   rand mean=+4.6751 (N=16)   gap=-0.9890  z=-2.19
+   SEED1-only (Part-1, 6+6): a=-3 mean=+3.6693   rand mean=+4.3435   gap=-0.6742
+   checksum E2 (SEED1 exact match): 12/12
+
+====================================================================================================
+PART A -- FRESH UNPAIRED SAMPLE (SEED=14122026): 5 bit-lengths (12..16b) x 2 types x 18 nonsingular curves (N=90/type)
+====================================================================================================
+
+  --- aggregation fx ---
+  2^12: a=-3: mean=-0.0331 sd=0.1448 [-0.29,+0.38]   rand: mean=+0.0094 sd=0.0913 [-0.21,+0.14]    gap=-0.0425
+  2^13: a=-3: mean=-0.0401 sd=0.1164 [-0.20,+0.16]   rand: mean=-0.0027 sd=0.1278 [-0.17,+0.24]    gap=-0.0374
+  2^14: a=-3: mean=-0.0214 sd=0.1197 [-0.27,+0.19]   rand: mean=+0.0133 sd=0.0970 [-0.14,+0.20]    gap=-0.0347
+  2^15: a=-3: mean=-0.0190 sd=0.0682 [-0.14,+0.11]   rand: mean=-0.0048 sd=0.0748 [-0.15,+0.10]    gap=-0.0143
+  2^16: a=-3: mean=+0.0287 sd=0.0676 [-0.08,+0.18]   rand: mean=+0.0115 sd=0.0659 [-0.10,+0.14]    gap=+0.0172
+   POOLED 2^12-2^16 a=-3          N= 90  mean=-0.0170  sd=0.1081  min=-0.2885  max=+0.3846
+   POOLED 2^12-2^16 rand          N= 90  mean=+0.0054  sd=0.0920  min=-0.2083  max=+0.2394
+   Welch z = -1.49  (mean diff -0.0223);  trimmed(+-3): z = -1.80
+
+  --- aggregation sx ---
+  2^12: a=-3: mean=-0.2572 sd=1.0647 [-2.08,+2.77]   rand: mean=+0.0799 sd=0.6593 [-1.44,+1.07]    gap=-0.3371
+  2^13: a=-3: mean=-0.3591 sd=1.0186 [-1.92,+1.38]   rand: mean=-0.0212 sd=1.1181 [-1.59,+2.02]    gap=-0.3380
+  2^14: a=-3: mean=-0.2063 sd=1.2147 [-2.53,+2.01]   rand: mean=+0.1223 sd=0.9864 [-1.41,+1.97]    gap=-0.3286
+  2^15: a=-3: mean=-0.2321 sd=0.8363 [-1.70,+1.31]   rand: mean=-0.0472 sd=0.9310 [-1.79,+1.26]    gap=-0.1850
+  2^16: a=-3: mean=+0.4238 sd=0.9794 [-1.04,+2.49]   rand: mean=+0.1498 sd=0.9464 [-1.39,+1.90]    gap=+0.2740
+   POOLED 2^12-2^16 a=-3          N= 90  mean=-0.1262  sd=1.0453  min=-2.5298  max=+2.7735
+   POOLED 2^12-2^16 rand          N= 90  mean=+0.0567  sd=0.9222  min=-1.7942  max=+2.0175
+   Welch z = -1.24  (mean diff -0.1829);  trimmed(+-3): z = -1.49
+
+  --- aggregation e2x2 ---
+  2^12: a=-3: mean=+3.7381 sd=1.6462 [+1.61,+9.29]   rand: mean=+3.9784 sd=0.8531 [+2.27,+5.26]    gap=-0.2403
+  2^13: a=-3: mean=+3.6284 sd=1.0400 [+2.19,+5.54]   rand: mean=+3.9720 sd=1.2539 [+2.42,+6.69]    gap=-0.3436
+  2^14: a=-3: mean=+3.7916 sd=1.1542 [+1.80,+6.26]   rand: mean=+4.0934 sd=0.9939 [+2.61,+6.20]    gap=-0.3018
+  2^15: a=-3: mean=+3.7842 sd=0.6649 [+2.74,+5.06]   rand: mean=+3.9564 sd=0.7145 [+2.62,+4.99]    gap=-0.1722
+  2^16: a=-3: mean=+4.2984 sd=0.7278 [+3.24,+5.99]   rand: mean=+4.1062 sd=0.6888 [+3.09,+5.57]    gap=+0.1922
+   POOLED 2^12-2^16 a=-3          N= 90  mean=+3.8481  sd=1.1041  min=+1.6113  max=+9.2870
+   POOLED 2^12-2^16 rand          N= 90  mean=+4.0213  sd=0.9057  min=+2.2682  max=+6.6931
+   Welch z = -1.15  (mean diff -0.1731);  trimmed(+-3): z = -1.63
+   sign consistency (a=-3 lower in Ttw/sqrtX): 4/5 bins  [True, True, True, True, False]
+   corr(Ttw(0)/sqrtX, Ttw_full/sqrt(p)) [a=-3] = +0.139
+   corr(Ttw(0)/sqrtX, Ttw_full/sqrt(p)) [rand] = +0.094
+
+====================================================================================================
+PART A' -- PAIRED DESIGN (SEED=26042026): same (p,b), a=-3 vs a=rand; 160 prime draws x 6 b (all nonsingular)
+====================================================================================================
+  12b: mean(d/sqrtX) = -0.147  mean(d/X) = -0.0205  (N=192)
+  13b: mean(d/sqrtX) = -0.075  mean(d/X) = -0.0087  (N=192)
+  14b: mean(d/sqrtX) = -0.045  mean(d/X) = -0.0043  (N=192)
+  15b: mean(d/sqrtX) = -0.105  mean(d/X) = -0.0088  (N=192)
+  16b: mean(d/sqrtX) = +0.199  mean(d/X) = +0.0140  (N=192)
+   PAIRED (pair-level, N=960):  mean(d/sqrtX) = -0.0347  sd = 1.4390  se = 0.0464  z = -0.75
+   PAIRED (pair-level, N=960):  mean(d/X)     = -0.0057  sd = 0.1451  se = 0.0047  z = -1.21
+   PAIRED (160 prime draws):   mean(d/sqrtX) = -0.0347  se = 0.0441  z = -0.79
+   PAIRED (160 prime draws):   mean(d/X)     = -0.0057  se = 0.0045  z = -1.26
+   PAIRED (154 distinct primes): mean(d/sqrtX) = -0.0318  se = 0.0439  z = -0.72
+   PAIRED (154 distinct primes): mean(d/X)     = -0.0054  se = 0.0044  z = -1.24
+   (H0: E[d]=0 -- mean T_0 = 0 both for a=-3 over b and for generic a)
+
+====================================================================================================
+PART B -- CHEBYSHEV-DICKSON (SEED=43212026): x = u+u^-1, x^3-3x = u^3+u^-3; identities + twist
+====================================================================================================
+  identities (N=10 curves): Usum=T0+Q_X: 10/10 | |U_X|=X+sum chi(x^2-4): 10/10 | twist chi(u)chi(v^2+bv+1): 10/10 | sum_u = Ttw_full+Q_full: 10/10 | Eisenstein w-split (chi(b^2-4)=1): 3/3 | p==2mod3: sum_u=sum_v: 6/6
+  CONCLUSIONS: (1) summand chi(u^3+u^-3+b) is invariant on the fiber {u, u^-1} (x = u+u^-1);
+               fiber multiplicity m(x) = 1+chi(x^2-4) => Usum = T0 + Q_X (Q_X is a degree-5 sum),
+               so substitution does not isolate T0; (2) twist chi(u)*chi(v^2+bv+1) is multiplicative in u,
+               with palindromic v^2+bv+1 (roots w, w^-1; w+w^-1 = -b; disc b^2-4),
+               but the preimage U_X = {u+u^-1 < X} is additively defined, so Burgess does not apply.
+
+====================================================================================================
+PART C -- QUADRATIC CHARACTERS / DISCRIMINANT (SEED=27182026): a=-3, 60 primes x 8 b; conditional means of Ttw(0)/sqrt(X)
+====================================================================================================
+
+  --- condition: chi_m3 ---
+   chi_m3=-1: N_primes=28  mean(Ttw/sqrtX)=-0.059  sd=0.322  z=-0.97
+   chi_m3=+1: N_primes=30  mean(Ttw/sqrtX)=+0.088  sd=0.353  z=+1.36
+
+  --- condition: chi_3 ---
+   chi_3=-1: N_primes=28  mean(Ttw/sqrtX)=-0.011  sd=0.406  z=-0.15
+   chi_3=+1: N_primes=30  mean(Ttw/sqrtX)=+0.043  sd=0.278  z=+0.85
+
+  --- condition: chi_m1 ---
+   chi_m1=-1: N_primes=28  mean(Ttw/sqrtX)=+0.035  sd=0.330  z=+0.55
+   chi_m1=+1: N_primes=30  mean(Ttw/sqrtX)=+0.000  sd=0.361  z=+0.01
+
+  --- condition: chi_disc ---
+   chi_disc=-1: N=242  mean(Ttw/sqrtX)=+0.006  sd=0.998  z=+0.10
+   chi_disc=+1: N=238  mean(Ttw/sqrtX)=+0.025  sd=1.001  z=+0.38
+
+  --- condition: chi_b2m4 ---
+   chi_b2m4=-1: N=254  mean(Ttw/sqrtX)=+0.007  sd=0.982  z=+0.12
+   chi_b2m4=+1: N=226  mean(Ttw/sqrtX)=+0.025  sd=1.019  z=+0.37
+
+  --- condition: chi_4mb2 ---
+   chi_4mb2=-1: N=254  mean(Ttw/sqrtX)=+0.005  sd=1.026  z=+0.08
+   chi_4mb2=+1: N=226  mean(Ttw/sqrtX)=+0.027  sd=0.969  z=+0.42
+
+  --- condition: chi_b ---
+   chi_b=-1: N=233  mean(Ttw/sqrtX)=-0.011  sd=1.085  z=-0.15
+   chi_b=+1: N=247  mean(Ttw/sqrtX)=+0.040  sd=0.911  z=+0.69
+
+  --- condition: chi_bm2 ---
+   chi_bm2=-1: N=246  mean(Ttw/sqrtX)=-0.024  sd=1.003  z=-0.38
+   chi_bm2=+1: N=234  mean(Ttw/sqrtX)=+0.057  sd=0.994  z=+0.88
+
+  --- condition: chi_bp2 ---
+   chi_bp2=-1: N=242  mean(Ttw/sqrtX)=-0.046  sd=0.998  z=-0.71
+   chi_bp2=+1: N=238  mean(Ttw/sqrtX)=+0.078  sd=0.998  z=+1.20
+
+  --- Galois (number of F_p roots of x^3-3x+b) ---
+   nroots=0: N=157  mean(Ttw/sqrtX)=+0.014  sd=0.992  z=+0.18
+   nroots=1: N=242  mean(Ttw/sqrtX)=+0.006  sd=0.998  z=+0.10
+   nroots=3: N= 81  mean(Ttw/sqrtX)=+0.046  sd=1.025  z=+0.40
+
+  --- joint (chi_disc, chi_b): mean(Ttw/sqrtX) ---
+   chi_disc=+1: [chi_b=+1: N=117 mean=+0.110]  [chi_b=-1: N=121 mean=-0.057]  
+   chi_disc=-1: [chi_b=+1: N=130 mean=-0.022]  [chi_b=-1: N=112 mean=+0.040]  
+
+  --- correlation corr(Ttw(0)/sqrtX, symbol) ---
+   corr(chi_m3    , Ttw/sqrtX) = +0.071  (N=480)
+   corr(chi_3     , Ttw/sqrtX) = +0.025  (N=480)
+   corr(chi_m1    , Ttw/sqrtX) = -0.017  (N=480)
+   corr(chi_disc  , Ttw/sqrtX) = +0.009  (N=480)
+   corr(chi_b2m4  , Ttw/sqrtX) = +0.009  (N=480)
+   corr(chi_b     , Ttw/sqrtX) = +0.025  (N=480)
+   corr(chi_bm2   , Ttw/sqrtX) = +0.041  (N=480)
+   corr(chi_bp2   , Ttw/sqrtX) = +0.062  (N=480)
+   corr(chi_4mb2  , Ttw/sqrtX) = +0.011  (N=480)
+
+  --- D = #{(x,y) in box, x!=y, x^3-3x == y^3-3y mod p} (mean-variance lemma check) ---
+   sample (every 24th row): p=2591: D=0, p=3677: D=2, p=3037: D=0, p=14851: D=0, p=12197: D=0, p=28387: D=0
+   mean D = 0.40  (X ~ 50..178;  Var(Ttw0) = X + D - X^2/p)
+
+====================================================================================================
+PART D -- 2x2 STRATIFICATION (type x chi_p(-3)) on A0 and fresh unpaired samples (Ttw(0)/X)
+====================================================================================================
+  [A0 (original 44)]
+   a=-3  chi(-3)=+1: N=10  mean(Ttw/X)=-0.0386  sd=0.0704   [mean f/X = 0.9614]
+   a=-3  chi(-3)=-1: N=12  mean(Ttw/X)=-0.0129  sd=0.1087   [mean f/X = 0.9871]
+   rand  chi(-3)=+1: N= 9  mean(Ttw/X)=+0.0575  sd=0.1872   [mean f/X = 1.0575]
+   rand  chi(-3)=-1: N=13  mean(Ttw/X)=+0.0196  sd=0.0881   [mean f/X = 1.0196]
+  [fresh (180)]
+   a=-3  chi(-3)=+1: N=51  mean(Ttw/X)=-0.0292  sd=0.1120   [mean f/X = 0.9708]
+   a=-3  chi(-3)=-1: N=39  mean(Ttw/X)=-0.0010  sd=0.1019   [mean f/X = 0.9990]
+   rand  chi(-3)=+1: N=49  mean(Ttw/X)=+0.0078  sd=0.0945   [mean f/X = 1.0078]
+   rand  chi(-3)=-1: N=41  mean(Ttw/X)=+0.0024  sd=0.0900   [mean f/X = 1.0024]
+
+====================================================================================================
+SUMMARY VERDICT
+====================================================================================================
+  fx    [A0  ] a=-3: -0.0246 (se 0.0196, N=22)   rand: +0.0351 (se 0.0287, N=22)   gap=-0.0597  z=-1.72
+  fx    [fresh] a=-3: -0.0170 (se 0.0114, N=90)   rand: +0.0054 (se 0.0097, N=90)   gap=-0.0223  z=-1.49
+  sx    [A0  ] a=-3: -0.1892 (se 0.1961, N=22)   rand: +0.2095 (se 0.2610, N=22)   gap=-0.3987  z=-1.22
+  sx    [fresh] a=-3: -0.1262 (se 0.1102, N=90)   rand: +0.0567 (se 0.0972, N=90)   gap=-0.1829  z=-1.24
+  e2x2  [A0  ] a=-3: +3.7362 (se 0.1812, N=22)   rand: +4.3895 (se 0.2977, N=22)   gap=-0.6532  z=-1.87
+  e2x2  [fresh] a=-3: +3.8481 (se 0.1164, N=90)   rand: +4.0213 (se 0.0955, N=90)   gap=-0.1731  z=-1.15
+  paired d/sqrtX (N=960): -0.0347 (se 0.0464)  z=-0.75
+  paired d/X     (N=960): -0.0057 (se 0.0047)  z=-1.21
+  clustered (160 draws)   d/sqrtX: -0.0347 (se 0.0441)  z=-0.79
+  clustered (160 draws)   d/X    : -0.0057 (se 0.0045)  z=-1.26
+  clustered (154 primes) d/sqrtX: -0.0318 (se 0.0439)  z=-0.72
+  clustered (154 primes) d/X    : -0.0054 (se 0.0044)  z=-1.24
+
+Saved full-precision dataset to data_deficit.json.
